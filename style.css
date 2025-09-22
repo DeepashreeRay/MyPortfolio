@@ -1,0 +1,158 @@
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #3b2a6d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Neon Text with minimal blur */
+.neon-text {
+  color: #9b5de5;
+  text-shadow: 
+    0 0 1px #9b5de5,  /* very small inner glow */
+    0 0 3px #7b2cbf;  /* subtle outer glow */
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 1px #9b5de5, 0 0 2px #7b2cbf; }
+  50% { text-shadow: 0 0 2px #7b2cbf, 0 0 3px #9b5de5; }
+  100% { text-shadow: 0 0 1px #9b5de5, 0 0 2px #7b2cbf; }
+}
+
+/* Sliding Text Animation */
+.slide-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 1s forwards 0.5s;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Gradient Button */
+.btn-gradient {
+  background: linear-gradient(135deg, #9b5de5, #3a0ca3);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #3a0ca3, #9b5de5);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(155, 93, 229, 0.5);
+}
+
+/* Canvas for Particles */
+#hero-canvas {
+  z-index: 0;
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.glow-text {
+  color: #a78bfa;
+  text-shadow: 0 0 8px #a78bfa, 0 0 16px #8b5cf6;
+}
+
+/* Buttons */
+.btn-purple {
+  background: #8b5cf6;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+  background: #3b82f6;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 92, 246, 0.4);
+}
+
+.btn-outline-purple {
+  border: 1px solid #8b5cf6;
+  color: #8b5cf6;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-purple:hover {
+  background: #8b5cf6;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Skill Cards */
+.skill-card {
+  background: rgba(139, 92, 246, 0.1);
+  padding: 0.75rem 1rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+}
+
+/* Project Cards */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(139, 92, 246, 0.3);
+}
+
+.border-purple {
+  border: 1px solid #8b5cf6 !important;
+}
+
+/* Navbar */
+.navbar-nav .nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #8b5cf6 !important;
+}
+
+/* Experience Section */
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+}
+
+/* Contact Section */
+#contact a:hover {
+  text-decoration: none;
+  color: #a78bfa !important;
+}

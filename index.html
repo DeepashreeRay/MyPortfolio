@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepashree Ray | Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3 bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="#">Deepashree Ray</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-medium">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center justify-content-center text-center text-white position-relative">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-3 neon-text">Hi, I'm Deepashree Ray</h1>
+    <p class="lead mb-4 slide-in">Frontend Developer | Angular | JavaScript | UI/UX Enthusiast</p>
+    <a href="#projects" class="btn btn-gradient btn-lg shadow-lg">View My Work <i class="fas fa-arrow-right ms-2"></i></a>
+  </div>
+  <!-- Optional Particle Background -->
+  <canvas id="hero-canvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5 bg-dark text-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-purple mb-4">About Me</h2>
+    <p class="lead mx-auto" style="max-width:700px;">
+      I am a passionate Frontend Developer specializing in Angular, JavaScript, and creating beautiful, responsive web applications. 
+      I enjoy crafting intuitive UI/UX designs and delivering high-quality, maintainable code in agile environments.
+    </p>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-5 bg-secondary-dark text-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-purple mb-5">Skills</h2>
+    <div class="row g-3 justify-content-center">
+      <div class="col-md-2 col-4 skill-card">Angular</div>
+      <div class="col-md-2 col-4 skill-card">JavaScript</div>
+      <div class="col-md-2 col-4 skill-card">TypeScript</div>
+      <div class="col-md-2 col-4 skill-card">Node.js</div>
+      <div class="col-md-2 col-4 skill-card">CSS</div>
+      <div class="col-md-2 col-4 skill-card">Bootstrap</div>
+      <div class="col-md-2 col-4 skill-card">HTML</div>
+      <div class="col-md-2 col-4 skill-card">UI/UX</div>
+      <div class="col-md-2 col-4 skill-card">SQL</div>
+      <div class="col-md-2 col-4 skill-card">JSON</div>
+      <div class="col-md-2 col-4 skill-card">GitHub</div>
+      <div class="col-md-2 col-4 skill-card">Agile</div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-5 bg-dark text-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-purple mb-5">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-lg project-card h-100 bg-dark text-light border-purple">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Portfolio Website">
+          <div class="card-body">
+            <h5 class="card-title glow-text">Portfolio Website</h5>
+            <p class="card-text">A personal portfolio showcasing my skills, projects, and contact info.</p>
+            <a href="#" class="btn btn-outline-purple btn-sm"><i class="fas fa-link me-1"></i> View</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-lg project-card h-100 bg-dark text-light border-purple">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Todo App">
+          <div class="card-body">
+            <h5 class="card-title glow-text">Todo App</h5>
+            <p class="card-text">Task manager app built with Angular and TypeScript, supporting CRUD operations.</p>
+            <a href="#" class="btn btn-outline-purple btn-sm"><i class="fas fa-link me-1"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-lg project-card h-100 bg-dark text-light border-purple">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Dashboard">
+          <div class="card-body">
+            <h5 class="card-title glow-text">Dashboard</h5>
+            <p class="card-text">Analytics dashboard displaying charts and SQL-based data.</p>
+            <a href="#" class="btn btn-outline-purple btn-sm"><i class="fas fa-link me-1"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<!-- Experience Section -->
+<section id="experience" class="py-5 bg-secondary-dark text-light">
+  <div class="container text-center">
+    <h2 class="fw-bold text-purple mb-5">Experience</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8 mb-4">
+        <div class="experience-card p-4 bg-dark text-light shadow-sm rounded">
+          <h5 class="glow-text">Angular / Node.js Developer</h5>
+          <p class="mb-1"><strong>PERFORMALYTIC (INDIA) PRIVATE LIMITED</strong> | Feb 2022 - Present</p>
+          <p>Developing web applications using Angular and Node.js, improving UI/UX, and collaborating in agile teams to deliver high-quality software solutions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-dark text-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4 text-purple">Contact Me</h2>
+    <p class="lead mb-3">Let's connect! Reach out via email or LinkedIn.</p>
+    
+    <p>
+      <a href="mailto:raydeepashree48@gmail.com" class="text-light me-3" target="_blank">
+        <i class="fas fa-envelope me-1"></i> raydeepashree48@gmail.com
+      </a>
+    </p>
+    
+    <p>
+      <a href="https://www.linkedin.com/in/deepashree-ray-b70196218/" class="text-light me-3" target="_blank">
+        <i class="fab fa-linkedin me-1"></i> LinkedIn
+      </a>
+      <a href="https://github.com/DeepashreeRay" class="text-light" target="_blank">
+        <i class="fab fa-github me-1"></i> GitHub
+      </a>
+    </p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-center text-secondary py-3">
+  &copy; 2025 Deepashree Ray. All rights reserved.
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
